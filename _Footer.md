@@ -1,0 +1,1 @@
+© Copyright 2021, Axel Gard | Get inkpot with [pip](https://pypi.org/project/inkpot/)
