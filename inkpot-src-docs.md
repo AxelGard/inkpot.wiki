@@ -1,4 +1,4 @@
-inkpot on inkpot pkg:
+inkpot used on inkpot pkg:
 
 # inkpot/
 ## inkpot/file.py
